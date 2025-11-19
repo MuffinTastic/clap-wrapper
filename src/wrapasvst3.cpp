@@ -1184,12 +1184,6 @@ void ClapAsVst3::onEndEdit(clap_id id)
 // ext-timer
 bool ClapAsVst3::register_timer(uint32_t period_ms, clap_id* timer_id)
 {
-  // restrict the timer to 30ms
-  if (period_ms < 30)
-  {
-    period_ms = 30;
-  }
-
   auto l = _timersObjects.size();
   for (decltype(l) i = 0; i < l; ++i)
   {
