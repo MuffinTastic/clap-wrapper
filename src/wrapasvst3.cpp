@@ -1378,7 +1378,7 @@ void ClapAsVst3::attachTimers(Steinberg::Linux::IRunLoop* r)
     {
       _idleHandler = Steinberg::owned(new IdleHandler(this));
     }
-    _iRunLoop->registerTimer(_idleHandler.get(), 30);
+    _iRunLoop->registerTimer(_idleHandler.get(), 10);
 
     for (auto& t : _timersObjects)
     {
